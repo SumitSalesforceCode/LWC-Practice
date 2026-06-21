@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="Grand Parent">
+        <p>
+            Selected Account:
+            {selectedAccountName}
+        </p>
+        <c-cg-parent
+            onaccountselected={handleAccountSelected}>
+        </c-cg-parent>
+    </lightning-card>
+</template>
